@@ -1,0 +1,45 @@
+# ESP-IDF
+build/
+sdkconfig.old
+managed_components/
+dependencies.lock
+.espressif/
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Project Data
+*.csv
+final_csi_data.csv
+
+# IDEs
+.vscode/
+.idea/
